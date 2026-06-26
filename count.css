@@ -1,0 +1,73 @@
+#total{
+    border: 25px;
+    border-color: black;
+   
+    text-align: justify;
+    padding-left: 2px;
+
+}
+h1{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(239, 101, 184);
+
+}
+label{
+    display: block;
+    text-align:center;
+    font-family: Verdana;
+    font-size: 5em;
+    padding-bottom: 0;
+    margin-bottom: 0%;
+    color: rgb(143, 192, 235);
+}
+#buttons{
+    text-align: center;
+    font-family: Verdana;
+    font-size: 3em;
+    
+
+}
+#decreasebtn{
+    padding: 15px;
+    border-radius: 5px;
+   background-color: rgb(255, 222, 253);
+    cursor: pointer;
+    border-color:rgb(143, 192, 235) ;
+}
+#decreasebtn:hover{
+    border: 2px;
+    border-radius: 3px;
+    background-color: rgb(255, 222, 253);
+   
+}
+
+#increasebtn{
+    padding: 15px;
+    cursor: pointer;
+    background-color: rgb(255, 222, 253);
+    border-radius: 5px;
+    border-color:rgb(143, 192, 235) ;
+}
+
+#increasebtn:hover{
+    border: 2px;
+    border-radius: 3px;
+    background-color: rgb(255, 222, 253);
+   
+}
+
+#resetbtn{
+    padding: 15px;
+    cursor: pointer;
+    background-color: rgb(255, 222, 253);
+    border-radius:5px;
+    border-color:rgb(143, 192, 235) ;
+}
+
+#resetbtn:hover{
+    border: 2px;
+    border-radius: 3px;
+    background-color: rgb(255, 222, 253);
+   
+}
